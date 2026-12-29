@@ -1,14 +1,15 @@
 
-let voterAge = 18;
+let voterAge = 20;
 
 let votingEligibility = (voterAgeComparition)=>{
 
     if(voterAgeComparition >=18){
-        return "Eligible Foe Voting";
+        return "Eligible For Voting";
     }
     else {
         return "Not Eligible For Voting";
     }
 
 }
-votingEligibility(voterAge);
+let votingEligibilty=votingEligibility(voterAge);
+console.log(`Voter ${votingEligibilty}`);
