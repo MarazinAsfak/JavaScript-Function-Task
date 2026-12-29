@@ -1,4 +1,4 @@
-let usageUnits = 150;
+let usageUnits = 955000;
 
  let calculateBill=(billUnites)=>{
 
