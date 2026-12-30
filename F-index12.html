@@ -1,0 +1,25 @@
+
+<script>
+// task-12
+
+ let factorialVlaueFromUser = Number(prompt('Enter your value'));
+
+ let calculateFactorial=(number)=>{
+   
+
+    let result = 1;
+    // okay why i keep this agian a variable and inside the function
+    // because i want to mutiplly one by one
+
+    for (let i = number; i >= 1; i--) {
+        result = result * i;
+        // inside the loop two things happen one i can't use the return because this is block scoop
+    }
+
+    return result;
+}
+
+let finalOutPut = calculateFactorial(factorialVlaueFromUser);
+console.log(`Factorial : ${finalOutPut}`);
+
+</script>
