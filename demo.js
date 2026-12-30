@@ -1,5 +1,5 @@
 // Function without Parameter & without Return
-console.log('Function without Parameter & without Return')
+console.log('Function without Parameter & without Return');
 function without(){
     let a =12;
     let b =13;
@@ -29,7 +29,7 @@ console.log('Function without Parameter & with Return')
 
 
  //Function with Parameter & with Return
- console.log('Function with Parameter & with Return');
+ console.log('Function with Argument & with paramiter  & with Return');
  function withwhole(get1,get2){
 
     let totalSub = get1 - get2;
