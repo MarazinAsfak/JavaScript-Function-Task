@@ -1,6 +1,6 @@
 // task-12
 
-function calculateFactorial(number) {
+ let calculateFactorial=(number)=>{
 
     let result = 1;
 
@@ -11,4 +11,5 @@ function calculateFactorial(number) {
     return result;
 }
 
-calculateFactorial(5);
+let finalOutPut = calculateFactorial(10);
+console.log(`Factorial : ${finalOutPut}`);
