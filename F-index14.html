@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        console.log('=== task-14 ===');
+// now do the 14th task
+
+let studentMark = Number(prompt('Enter Student Mark'));
+
+
+let calculateStudentMark = (compareStudentMark)=>{
+
+    if(compareStudentMark> 74 && compareStudentMark <=100){
+        return "Student Grade : A ";
+    }
+    else if(compareStudentMark >= 65 && compareStudentMark<=74 ){
+         return "Student Grade : B ";
+    }
+    else if(compareStudentMark >= 55 && compareStudentMark <=64 ){
+         return "Student Grade : C ";
+    }
+    else if(compareStudentMark >= 35 && compareStudentMark<=54 ){
+         return "Student Grade : S ";
+    }
+    else {
+        return "Student Mark is below 35 So Student Fail";
+    }
+}
+alert(calculateStudentMark(studentMark));
+    </script>
+</body>
+</html>
